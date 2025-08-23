@@ -32,7 +32,7 @@ class _HomePageState extends State<HomePage> {
         itemCount: quotes.length,
         itemBuilder: (context, index) => Card(
           child: ListTile(
-            // leading: Text("${quotes[index].id}"),
+            leading: Text("${quotes[index].id}"),
             title: Text(quotes[index].quote),
             subtitle: Text(" - ${quotes[index].author}"),
           ),
